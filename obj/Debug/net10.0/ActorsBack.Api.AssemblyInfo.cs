@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ActorsBack.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2f3c733180bf8f50604bf74b615986e50606e425")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9a025feac9672c7be5577c15a6126c0b1266bb06")]
 [assembly: System.Reflection.AssemblyProductAttribute("ActorsBack.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ActorsBack.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
